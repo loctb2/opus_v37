@@ -1,0 +1,94 @@
+{
+    "exchange": {
+        "name": "binance",
+        "api_key": "Iq9XoiKo0I2oEDyBErca0GGQm2bd1Z10F8XIlMzzxfeWtpDXDKKySmoOHUN1Rd78",
+        "api_secret": "BKljNk2ELoptG1WKbEvlUoDQpRCBwwbIhgE65aJtk1T1JbOG7A0nrWFUnyUc06dv",
+        "testnet": false,
+        "futures": true,
+        "margin_type": "ISOLATED"
+    },
+    
+    "api_key": "Iq9XoiKo0I2oEDyBErca0GGQm2bd1Z10F8XIlMzzxfeWtpDXDKKySmoOHUN1Rd78",
+    "api_secret": "BKljNk2ELoptG1WKbEvlUoDQpRCBwwbIhgE65aJtk1T1JbOG7A0nrWFUnyUc06dv",
+    
+    "capital": {
+        "_comment": "initial is auto-detected from Binance account balance",
+        "initial": "AUTO",
+        "risk_per_trade": 0.02,
+        "max_position_size": 0.50
+    },
+    
+    "telegram": {
+        "enabled": false,
+        "bot_token": "8443714707:AAHY2SchZgwJR9wMvmgoDDM-def9dtfgzpk",
+        "chat_id": "914401695"
+    },
+    "telegram_token": "8443714707:AAHY2SchZgwJR9wMvmgoDDM-def9dtfgzpk",
+    "telegram_chat_id": "914401695",
+    
+    "trading": {
+        "symbols": ["SUIUSDT", "DOGEUSDT", "BNBUSDT", "SOLUSDT", "XRPUSDT"],
+        "market_reference": ["BTCUSDT", "ETHUSDT"],
+        "timeframes": ["15m", "1h", "4h"],
+        "max_positions": 3,
+        "default_leverage": 5,
+        "margin_type": "ISOLATED",
+        "selectivity_base": 0.6,
+        "min_signal_quality": "B",
+        "allowed_regimes": ["STRONG_BULL", "BULL", "STRONG_BEAR", "BEAR", "RANGING"]
+    },
+    
+    "symbols": ["SUIUSDT", "DOGEUSDT", "BNBUSDT", "SOLUSDT", "XRPUSDT"],
+    "market_reference": ["BTCUSDT", "ETHUSDT"],
+    "leverage": 5,
+    "margin_type": "ISOLATED",
+    "scan_interval": 25,
+    
+    "signal_thresholds": {
+        "min_adx": 12,
+        "min_score": 2,
+        "rsi_oversold": 40,
+        "rsi_overbought": 60
+    },
+    
+    "grc": {
+        "max_dd_day": 5.0,
+        "max_dd_1h": 3.0,
+        "lockdown_dd": 10.0,
+        "max_exposure_pct": 80.0,
+        "max_corr_exposure_pct": 50.0,
+        "max_same_direction": 4,
+        "max_positions": 5,
+        "loss_streak_limit": 4,
+        "api_error_limit": 5
+    },
+    
+    "position_sizer": {
+        "base_risk_pct": 2.0,
+        "max_risk_pct": 3.0,
+        "min_risk_pct": 0.5,
+        "baseline_atr": 2.0
+    },
+    
+    "state_manager": {
+        "state_file": "data/state.json",
+        "backup_dir": "data/backups",
+        "save_interval": 60
+    },
+    
+    "strategy_scorer": {
+        "min_trades": 20,
+        "disable_threshold": 25
+    },
+    
+    "operational": {
+        "heartbeat_interval": 60,
+        "snapshot_time_utc": "00:00",
+        "health_check_interval": 60
+    },
+    
+    "persistence": {
+        "db_path": "./data/opus_state.db",
+        "backup_on_shutdown": true
+    }
+}
